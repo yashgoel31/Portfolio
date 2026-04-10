@@ -1,6 +1,10 @@
 import React, { useState, useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import project1Img from "../assets/project1.png";
+import project2Img from "../assets/project2.png";
+import project3Img from "../assets/project3.png";
+import project4Img from "../assets/project4.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -11,7 +15,7 @@ const projects = [
     title: "AI Mock Interview",
     subtitle: "AI-Powered Web Application",
     desc: "A full-stack intelligent web application built with React and Node.js using NextJS framework. Features real-time AI responses, user authentication, clean dashboard UI. Built to solve real-world problems using modern GenAI technologies.",
-    image: "/src/assets/project1.png",
+    image: project1Img,
     tech: ["React", "Node.js", "Javascript", "NextJS", "Tailwind", "PostgreSQL"],
     github: "https://github.com/yashgoel31/AI-Mock-Interview",
     live: "https://ai-mock-interview-eight-murex.vercel.app",
@@ -25,7 +29,7 @@ const projects = [
     title: "Form-Builder-SaaS",
     subtitle: "type-safe robust backend for a form builder web application",
     desc: "A powerful, type-safe robust backend for a form builder web application. This project is structured as a modern Monorepo using Turborepo and relies heavily on TypeScript and tRPC for seamless end-to-end type safety.",
-    image: "/src/assets/project2.png",
+    image: project2Img,
     tech: ["Node.js & Express", "tRPC", "Zod", "TurboRepo", "MongoDB & Mongoose", "Scalar"],
     github: "https://github.com/yashgoel31/Form-Builder-Saas",
     live: "https://github.com/yashgoel31/Form-Builder-Saas",
@@ -39,7 +43,7 @@ const projects = [
     title: "RepoStats",
     subtitle: "RepoStats analyzes any public GitHub repository",
     desc: "RepoStats is a full-stack GitHub repository analytics platform designed to provide structured insights into repository activity, community engagement, and development trends.",
-    image: "/src/assets/project3.png",
+    image: project3Img,
     tech: ["React", "Node.js", "Typescript", "NodeCache", "Recharts", "Axios"],
     github: "https://github.com/yashgoel31/RepoStats",
     live: "https://github.com/yashgoel31/RepoStats",
@@ -53,7 +57,7 @@ const projects = [
     title: "AlgoPlayground",
     subtitle: "",
     desc: "A comprehensive, interactive, and beautifully designed web application for visualizing and learning data structures and algorithms. Built with React, TypeScript, Zustand, and Tailwind CSS.",
-    image: "/src/assets/project4.png",
+    image: project4Img,
     tech: ["React", "Typescript", "Tailwind", "Zustand", "Framer Motion", "CodeMirror"],
     github: "https://github.com/yashgoel31/AlgoPlayground",
     live: "https://algo-playground-beta.vercel.app/",

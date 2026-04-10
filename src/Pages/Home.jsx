@@ -4,6 +4,7 @@ import About from "./About";
 import Project from "./Project";
 import Contact from "./Contact";
 import Footer from "../Components/Footer";
+import myPic from "../assets/pic.png";
 
 function Home() {
   return (
@@ -288,7 +289,7 @@ function Home() {
             <div className="dot-grid-tl" />
             <div className="avatar-card">
               <div className="avatar-inner">
-                <img src="src/assets/pic.png" alt="mypic" />
+                <img src={myPic} alt="mypic" />
               </div>
             </div>
             <div className="dot-grid" />
