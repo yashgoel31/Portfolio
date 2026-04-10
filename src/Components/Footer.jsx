@@ -584,7 +584,7 @@ function Footer() {
               <div className="footer-made-with">
                 Made with <span className="footer-heart">♥</span> &amp; lots of ☕
               </div>
-              <span className="footer-badge">v1.0.0</span>
+              <span className="footer-badge">v1.1.0</span>
             </div>
           </div>
 
